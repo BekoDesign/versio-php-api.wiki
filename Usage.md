@@ -75,3 +75,13 @@ There is an async and a sync version for all the requests.
 | ``create(array $data)`` 	| Creates a category based on the provided data   	| https://www.versio.nl/RESTapidoc/#api-Categories-Create 	|
 | ``delete($id)``         	| Deletetes the category based on the provided id 	| https://www.versio.nl/RESTapidoc/#api-Categories-Delete 	|
 
+#### Example
+
+````php
+$categoryResponse = $client->categories->list();
+if($categoryResponse->getStatusCode() == 200) {
+   $categories = json_decode($categoryResponse->getBody()->getContents());
+} else {
+   // Error
+}
+````
