@@ -162,6 +162,23 @@ if($response->getStatusCode() == 200) {
 | ``list()``              	| Returns a JSON list of all the reseller hosting plans | https://www.versio.nl/RESTapidoc/#api-Reseller_hosting-List_plans	|
 | ``get($id)``         	| Get a single Reseller Hosting Plan |https://www.versio.nl/RESTapidoc/#api-Reseller_hosting-Get_Resellerhosting_plan	|
 
+### SSL Approver
+
+| Code                    	| Description                                     	| Versio API                                              	|
+|-------------------------	|-------------------------------------------------	|---------------------------------------------------------	|
+| ``list($data)``              	| Returns a JSON list of all the SSL approvers for a domain (Provide the domain by: ``$data['domain'] = 'domain.com';``  | https://www.versio.nl/RESTapidoc/#api-SSL_certificates-List_approvers_e_mailadresses_used_to_validate_ssl_certficate	|
+
+### SSL Certificates
+
+| Code                    	| Description                                     	| Versio API                                              	|
+|-------------------------	|-------------------------------------------------	|---------------------------------------------------------	|
+| ``list()``              	| Returns a JSON list of all the SSL certificates | https://www.versio.nl/RESTapidoc/#api-SSL_certificates-List	|
+| ``create(array $data)`` 	| Orders a new SSL Certificate	| https://www.versio.nl/RESTapidoc/#api-SSL_certificates-Order	|
+| ``get($id)``         	| Get a single SSL Certificate |https://www.versio.nl/RESTapidoc/#api-SSL_certificates-Get_SSL_certificate	|
+| ``cancel($id)``         	| Cancels the SSL certificate based on the provided id | https://www.versio.nl/RESTapidoc/#api-SSL_certificates-Cancel_SSL_certificate	|
+| ``update($id, $data)``        | Changes or resent the apporver email | https://www.versio.nl/RESTapidoc/#api-SSL_certificates-Change_approver	|
+| ``renew($username, $data)``        | Reisse a SSL certificate with a different csr, but same CN. | https://www.versio.nl/RESTapidoc/#api-SSL_certificates-Reissue_SSL_certificate	|
+
 ### SSL Product
 
 | Code                    	| Description                                     	| Versio API                                              	|
