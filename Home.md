@@ -11,8 +11,6 @@ Installation through composer:
 composer require BekoDesign\VersioAPI
 ````
 
-**@Todo:** Submit project to composer
-
 ### Alternative
 
 Download [release](https://github.com/bekodesign/Versio-PHP-API/releases "Github releases").
