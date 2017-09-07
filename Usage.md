@@ -15,7 +15,7 @@ Please make sure that the IP Address of your server is added to the Versio Custo
 ## Basic setup
 
 The Client instance is providing a way to get the following instances:
- - ``categories()`` Category
+ - ``categories()`` [Category](https://github.com/beko1997/Versio-PHP-API/wiki/Usage#categories)
  - ``contacts()`` Contact
  - ``dsnTemplates()`` DnsTemplate
  - ``domains()`` Domain
@@ -153,3 +153,31 @@ if($response->getStatusCode() == 200) {
 | ``delete($username)``         	| Deletes the Reseller Hosting Account based on the provided username | https://www.versio.nl/RESTapidoc/#api-Reseller_hosting-Delete	|
 | ``update($username, $data)``        | Updates the Reseller Hosting Account | https://www.versio.nl/RESTapidoc/#api-Reseller_hosting-Update	|
 | ``renew($username, $data)``        | Renews the Reseller Hosting Account | https://www.versio.nl/RESTapidoc/#api-Reseller_hosting-Renew	|
+
+
+### Reseller Hosting Plans
+
+| Code                    	| Description                                     	| Versio API                                              	|
+|-------------------------	|-------------------------------------------------	|---------------------------------------------------------	|
+| ``list()``              	| Returns a JSON list of all the reseller hosting plans | https://www.versio.nl/RESTapidoc/#api-Reseller_hosting-List_plans	|
+| ``get($id)``         	| Get a single Reseller Hosting Plan |https://www.versio.nl/RESTapidoc/#api-Reseller_hosting-Get_Resellerhosting_plan	|
+
+
+### Webhosting
+
+| Code                    	| Description                                     	| Versio API                                              	|
+|-------------------------	|-------------------------------------------------	|---------------------------------------------------------	|
+| ``list()``              	| Returns a JSON list of all the webhosting accounts | https://www.versio.nl/RESTapidoc/#api-Webhosting-List	|
+| ``create(array $data)`` 	| Creates a new Webhosting Account  	| https://www.versio.nl/RESTapidoc/#api-Web_hosting-Create	|
+| ``get($username)``         	| Get a single Webhosting Account|https://www.versio.nl/RESTapidoc/#api-Web_hosting-Get_Webhosting_account	|
+| ``delete($username)``         	| Deletes the Webhosting Account based on the provided username | https://www.versio.nl/RESTapidoc/#api-Webhosting-Delete	|
+| ``update($username, $data)``        | Updates the Webhosting Account | https://www.versio.nl/RESTapidoc/#api-Webhosting-Update	|
+| ``renew($username, $data)``        | Renews the Webhosting Account | https://www.versio.nl/RESTapidoc/#api-Webhosting-Renew	|
+
+
+### Webhosting Plans
+
+| Code                    	| Description                                     	| Versio API                                              	|
+|-------------------------	|-------------------------------------------------	|---------------------------------------------------------	|
+| ``list()``              	| Returns a JSON list of all the webhosting plans | https://www.versio.nl/RESTapidoc/#api-Webhosting-List_plans	|
+| ``get($id)``         	| Get a single Webhosting Plan |https://www.versio.nl/RESTapidoc/#api-Webhosting-Get_Resellerhosting_plan	|
