@@ -162,6 +162,20 @@ if($response->getStatusCode() == 200) {
 | ``list()``              	| Returns a JSON list of all the reseller hosting plans | https://www.versio.nl/RESTapidoc/#api-Reseller_hosting-List_plans	|
 | ``get($id)``         	| Get a single Reseller Hosting Plan |https://www.versio.nl/RESTapidoc/#api-Reseller_hosting-Get_Resellerhosting_plan	|
 
+### SSL Product
+
+| Code                    	| Description                                     	| Versio API                                              	|
+|-------------------------	|-------------------------------------------------	|---------------------------------------------------------	|
+| ``list()``              	| Returns a JSON list of all the SSL products | https://www.versio.nl/RESTapidoc/#api-SSL_certificates-List_SSL_products	|
+| ``get($tld)``         	| Get a single SSL Product |https://www.versio.nl/RESTapidoc/#api-SSL_certificates-Get_SSL_product	|
+
+
+### TLD
+
+| Code                    	| Description                                     	| Versio API                                              	|
+|-------------------------	|-------------------------------------------------	|---------------------------------------------------------	|
+| ``list()``              	| Returns a JSON list of all the TLD's | https://www.versio.nl/RESTapidoc/#api-TLDs-Info_and_prices	|
+| ``get($tld)``         	| Get a single TLD info object |https://www.versio.nl/RESTapidoc/#api-TLDs-Get_Specific_tld_and_prices	|
 
 ### Webhosting
 
