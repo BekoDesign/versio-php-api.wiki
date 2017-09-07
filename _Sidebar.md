@@ -1,3 +1,4 @@
+ - [Basic setup](https://github.com/beko1997/Versio-PHP-API/wiki/Usage#basic-setup)
  - [Category](https://github.com/beko1997/Versio-PHP-API/wiki/Usage#categories)
  - [Contacts](https://github.com/beko1997/Versio-PHP-API/wiki/Usage#contacts)
  - [DNSTemplate](https://github.com/beko1997/Versio-PHP-API/wiki/Usage#dns-templates)
