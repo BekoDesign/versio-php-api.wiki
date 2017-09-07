@@ -16,17 +16,17 @@ Please make sure that the IP Address of your server is added to the Versio Custo
 
 The Client instance is providing a way to get the following instances:
  - ``categories()`` [Category](https://github.com/beko1997/Versio-PHP-API/wiki/Usage#categories)
- - ``contacts()`` Contact
- - ``dsnTemplates()`` DnsTemplate
- - ``domains()`` Domain
- - ``resellers()`` Reseller
- - ``resellerPlans()`` ResellerPlan
- - ``sslApprovers()`` SSLApprover
- - ``sslCertificates()`` SSLCertificate
- - ``sslProducts()`` SSLProduct
- - ``tld()`` TLD
- - ``webhosting()`` Webhosting
- - ``webhostingPlans()`` WebhostingPlan
+ - ``contacts()`` [Contacts](https://github.com/beko1997/Versio-PHP-API/wiki/Usage#contacts)
+ - ``dsnTemplates()`` [DNSTemplate](https://github.com/beko1997/Versio-PHP-API/wiki/Usage#dns-templates)
+ - ``domains()`` [Domain](https://github.com/beko1997/Versio-PHP-API/wiki/Usage#domains)
+ - ``resellers()`` [ResellerHosting](https://github.com/beko1997/Versio-PHP-API/wiki/Usage#reseller-hosting)
+ - ``resellerPlans()`` [ResellerPlan](https://github.com/beko1997/Versio-PHP-API/wiki/Usage#reseller-hosting-plans)
+ - ``sslApprovers()`` [SSLApprover](https://github.com/beko1997/Versio-PHP-API/wiki/Usage#ssl-approver)
+ - ``sslCertificates()`` [SSLCertificate](https://github.com/beko1997/Versio-PHP-API/wiki/Usage#ssl-certificates)
+ - ``sslProducts()`` [SSLProduct](https://github.com/beko1997/Versio-PHP-API/wiki/Usage#ssl-product)
+ - ``tld()`` [TLD](https://github.com/beko1997/Versio-PHP-API/wiki/Usage#tld)
+ - ``webhosting()`` [Webhosting](https://github.com/beko1997/Versio-PHP-API/wiki/Usage#webhosting)
+ - ``webhostingPlans()`` [WebhostingPlan](https://github.com/beko1997/Versio-PHP-API/wiki/Usage#webhosting-plans)
 
 So for example you can run a request for listing the categories like this:
 ````php
