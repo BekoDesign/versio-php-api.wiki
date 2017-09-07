@@ -78,10 +78,78 @@ There is an async and a sync version for all the requests.
 #### Example
 
 ````php
-$categoryResponse = $client->categories->list();
-if($categoryResponse->getStatusCode() == 200) {
-   $categories = json_decode($categoryResponse->getBody()->getContents());
+$response = $client->categories->list();
+if($response->getStatusCode() == 200) {
+   $categories = json_decode($response->getBody()->getContents());
 } else {
    // Error
 }
 ````
+
+### Contacts
+
+| Code                    	| Description                                     	| Versio API                                              	|
+|-------------------------	|-------------------------------------------------	|---------------------------------------------------------	|
+| ``list()``              	| Returns a JSON list of all the contacts | https://www.versio.nl/RESTapidoc/#api-Contacts-List 	|
+| ``create(array $data)`` 	| Creates a contact based on the provided data   	| https://www.versio.nl/RESTapidoc/#api-Contacts-Create 	|
+| ``delete($id)``         	| Deletetes the contact based on the provided id 	| https://www.versio.nl/RESTapidoc/#api-Contacts-Delete	|
+| ``resend($id)``         	| Resent contact validation mail or start up contact validation 	| https://www.versio.nl/RESTapidoc/#api-Contacts-Contact	|
+
+#### Example
+
+````php
+$response = $client->contacts->list();
+if($response->getStatusCode() == 200) {
+   $contacts = json_decode($response->getBody()->getContents());
+} else {
+   // Error
+}
+````
+
+### DNS Templates
+
+| Code                    	| Description                                     	| Versio API                                              	|
+|-------------------------	|-------------------------------------------------	|---------------------------------------------------------	|
+| ``list()``              	| Returns a JSON list of all the DNS templates | https://www.versio.nl/RESTapidoc/#api-DNS_templates-List 	|
+| ``create(array $data)`` 	| Creates a DNS template based on the provided data   	| https://www.versio.nl/RESTapidoc/#api-DNS_templates-Create 	|
+| ``delete($id)``         	| Deletetes the DNS template based on the provided id 	| https://www.versio.nl/RESTapidoc/#api-DNS_templates-Delete	|
+| ``update($id, $data)``        | Updates the DNS template | https://www.versio.nl/RESTapidoc/#api-DNS_templates-Update	|
+
+#### Example
+
+````php
+$response = $client->dnsTemplates->list();
+if($response->getStatusCode() == 200) {
+   $dnsTemplates = json_decode($response->getBody()->getContents());
+} else {
+   // Error
+}
+````
+
+### Domains
+
+| Code                    	| Description                                     	| Versio API                                              	|
+|-------------------------	|-------------------------------------------------	|---------------------------------------------------------	|
+| ``list()``              	| Returns a JSON list of all the DNS templates | https://www.versio.nl/RESTapidoc/#api-Domains-List 	|
+| ``create(array $data)`` 	| Registers a domain based on the provided data (Please provide the domain in the data array ``$data['domain'] = 'domain.com'``)   	| https://www.versio.nl/RESTapidoc/#api-Domains-Register 	|
+| ``get($domain)``         	| Get a single domain	| https://www.versio.nl/RESTapidoc/#api-Domains-Domain	|
+| ``delete($domain)``         	| Deletetes the Domain  based on the provided id 	| https://www.versio.nl/RESTapidoc/#api-Domains-Delete	|
+| ``update($domain, $data)``        | Updates the Domain | https://www.versio.nl/RESTapidoc/#api-Domains-Update	|
+| ``check($domain)``        | Checks the availability of the provided Domain | https://www.versio.nl/RESTapidoc/#api-Domains-Update	|
+| ``renew($domain, $data)``        | Renews the Domain | https://www.versio.nl/RESTapidoc/#api-Domains-Renew	|
+| ``transfer($domain, $data)``        | Transfers the Domain | https://www.versio.nl/RESTapidoc/#api-Domains-Transfer	|
+| ``transferNominet($domain, $data)``        | Transfer the provided domain out Nominet (Only *.uk domains) | https://www.versio.nl/RESTapidoc/#api-Domains-Transfer_out	|
+| ``transferStatus($domain, $process_id)``        | Get the status of a transfer process | https://www.versio.nl/RESTapidoc/#api-Domains-Transfer_status	|
+
+
+
+### Reseller Hosting
+
+| Code                    	| Description                                     	| Versio API                                              	|
+|-------------------------	|-------------------------------------------------	|---------------------------------------------------------	|
+| ``list()``              	| Returns a JSON list of all the reseller hosting accounts | https://www.versio.nl/RESTapidoc/#api-Reseller_hosting-List	|
+| ``create(array $data)`` 	| Creates a new Reseller Hosting Account  	| https://www.versio.nl/RESTapidoc/#api-Reseller_hosting-Create	|
+| ``get($username)``         	| Get a single Reseller Hosting Account|https://www.versio.nl/RESTapidoc/#api-Reseller_hosting-Get_Resellerhosting_account	|
+| ``delete($username)``         	| Deletes the Reseller Hosting Account based on the provided username | https://www.versio.nl/RESTapidoc/#api-Reseller_hosting-Delete	|
+| ``update($username, $data)``        | Updates the Reseller Hosting Account | https://www.versio.nl/RESTapidoc/#api-Reseller_hosting-Update	|
+| ``renew($username, $data)``        | Renews the Reseller Hosting Account | https://www.versio.nl/RESTapidoc/#api-Reseller_hosting-Renew	|
