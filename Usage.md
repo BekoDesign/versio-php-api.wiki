@@ -78,7 +78,7 @@ There is an async and a sync version for all the requests.
 #### Example
 
 ````php
-$response = $client->categories->list();
+$response = $client->categories()->list();
 if($response->getStatusCode() == 200) {
    $categories = json_decode($response->getBody()->getContents());
 } else {
@@ -98,7 +98,7 @@ if($response->getStatusCode() == 200) {
 #### Example
 
 ````php
-$response = $client->contacts->list();
+$response = $client->contacts()->list();
 if($response->getStatusCode() == 200) {
    $contacts = json_decode($response->getBody()->getContents());
 } else {
@@ -118,7 +118,7 @@ if($response->getStatusCode() == 200) {
 #### Example
 
 ````php
-$response = $client->dnsTemplates->list();
+$response = $client->dnsTemplates()->list();
 if($response->getStatusCode() == 200) {
    $dnsTemplates = json_decode($response->getBody()->getContents());
 } else {
